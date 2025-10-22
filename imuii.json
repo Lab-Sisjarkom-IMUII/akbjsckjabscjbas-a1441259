@@ -1,0 +1,11 @@
+{
+  "name": "'",
+  "framework": "react",
+  "language": "javascript",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npm start",
+  "domain": "akbjsckjabscjbas",
+  "email": "22523184@gmail.com",
+  "secretKey": "imuii_86724d941e61541ce560b5ef6501db98864466bfdfdb5fabf44f45f68901d48d",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/akbjsckjabscjbas-a1441259.git"
+}
